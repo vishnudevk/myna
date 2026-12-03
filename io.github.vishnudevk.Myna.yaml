@@ -49,7 +49,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/canonical/myna.git
-        commit: 087105e1c46ee8e29380279ae3023cb1c48e92e3
+        commit: e517860821734616443f99fbbf3ef4626ac4cedc
       - type: file
         path: scripts/myna-server-cli
       - type: file
@@ -106,7 +106,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/canonical/myna.git
-        commit: 087105e1c46ee8e29380279ae3023cb1c48e92e3
+        commit: e517860821734616443f99fbbf3ef4626ac4cedc
       - type: patch
         path: patches/0001-flatpak-backend-support.patch
       - type: patch
